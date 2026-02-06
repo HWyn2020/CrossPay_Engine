@@ -78,7 +78,7 @@ jobs:
     name: Deploy
     needs: [test, security]
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: false  # Deploy disabled: add SERVER_HOST, SERVER_USER, SSH_PRIVATE_KEY to repo secrets to enable
 
     steps:
       - uses: actions/checkout@v4
